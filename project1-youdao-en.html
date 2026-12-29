@@ -48,7 +48,35 @@ html
 <style>
         html { scroll-behavior: smooth; }
     </style>
-<link href="assets/covers.css" rel="stylesheet"/><link href="assets/final-polish.css" rel="stylesheet"/></head>
+<link href="assets/covers.css" rel="stylesheet"/><link href="assets/final-polish.css" rel="stylesheet"/><style>
+/* ===== Project 01 · 作品选辑 ===== */
+.work-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.work-tabs button{font-size:12.5px;letter-spacing:.02em;padding:9px 16px;border:1px solid #dbe4ec;color:#3c4b5c;background:#fff;border-radius:999px;cursor:pointer;transition:all .2s}
+.work-tabs button:hover{border-color:#3e92cc;color:#0a2463}
+.work-tabs button.active{background:#0a2463;border-color:#0a2463;color:#fff}
+.work-panel{display:none}
+.work-panel.active{display:block}
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.wcard{border:1px solid #e2e8f0;background:#fff;display:flex;flex-direction:column;min-width:0}
+.wcard.wspan{grid-column:1/-1}
+.wcard .wcover{display:block;width:100%;height:auto;aspect-ratio:1242/913;padding:0;border:0;border-bottom:1px solid #eef2f6;background:#fff;cursor:zoom-in;overflow:hidden}
+.wcard .wcover img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .4s}
+.wcard .wcover:hover img{transform:scale(1.02)}
+.wcard .wbody{padding:18px 20px 20px}
+.wtag{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#3e92cc;font-weight:600}
+.wtitle{font-size:15px;font-weight:600;color:#0a2463;line-height:1.6;margin:8px 0 8px}
+.wdesc{font-size:13.5px;line-height:1.8;color:#5a6b7c}
+.wmeta{margin-top:14px;padding-top:12px;border-top:1px dashed #e2e8f0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#7b8a97}
+.wmeta b{color:#0a2463;font-weight:600}
+.wtable{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}
+.wtable th{text-align:left;font-weight:600;color:#0a2463;font-size:11.5px;letter-spacing:.06em;border-bottom:1px solid #dbe4ec;padding:8px 10px 8px 0}
+.wtable td{padding:9px 10px 9px 0;border-bottom:1px solid #f1f5f9;color:#4a5b6c;line-height:1.6;vertical-align:top}
+.wtable td:first-child{white-space:nowrap;color:#0a2463;font-variant-numeric:tabular-nums}
+.work-note{font-size:12px;color:#8a97a5;margin:0 0 22px}
+@media(max-width:640px){.work-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
 <body class="font-sans antialiased bg-white text-gray-900">
 <!-- 图片灯箱 -->
 <div class="lightbox" id="lightbox">
@@ -128,9 +156,200 @@ html
 </div>
 </div>
 </section>
+<!-- Selected outputs -->
+<section class="section-padding border-b border-border fade-in" id="works">
+<div class="container-custom">
+<h2 class="font-serif text-2xl font-bold text-primary mb-3">05 · Selected Outputs</h2>
+<p class="text-secondary/80 leading-relaxed mb-2">Four kinds of deliverables, each traceable to a real file: policy monitoring and research, programme applications, convenings, and compliance work.</p>
+<p class="work-note">16 pieces in total · click a cover to enlarge</p>
+<div class="work-tabs" role="tablist" aria-label="Output categories">
+<button aria-selected="true" class="active" data-tab="policy" role="tab" type="button">Policy monitoring · 4</button>
+<button aria-selected="false" data-tab="apply" role="tab" type="button">Applications · 4</button>
+<button aria-selected="false" data-tab="event" role="tab" type="button">Convenings · 4</button>
+<button aria-selected="false" data-tab="compliance" role="tab" type="button">Compliance &amp; tooling · 4</button>
+</div>
+
+<!-- Policy monitoring -->
+<div class="work-panel active" data-panel="policy">
+<div class="work-grid">
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Monitoring · Daily routine</span>
+<h3 class="wtitle">Five-track daily AI policy bulletin</h3>
+<p class="wdesc">A fixed sweep of five tracks — education, cyberspace administration, national subsidy policy, regional growth measures and Guangdong advertising policy — issued at 17:00 every day. Scheduled retrieval does the repeat work; judgement stays on source verification and business relevance.</p>
+<div class="wmeta"><span><b>21</b> issues</span><span><b>300+</b> updates</span><span><b>~126k</b> Chinese characters</span><span><b>20</b> official sources</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Ledger · Policy tracking</span>
+<h3 class="wtitle">Guangdong advertising policy ledger (industry, commerce, development &amp; reform)</h3>
+<p class="wdesc">Three ledgers compared line by line to flag new and adjacent policies; the advertising clause in Guangzhou’s service-industry plan was brought into city-level tracking, with a same-day flag, next-day write-back rule.</p>
+<div class="wmeta"><span><b>23</b> entries on file</span><span><b>8</b> new policies flagged (7 provincial · 1 municipal)</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Report · Thematic</span>
+<h3 class="wtitle">Hainan Free Trade Port advertising policy report</h3>
+<p class="wdesc">Seven incentives — income tax, talent support, 59-country visa-free entry, cultural construction fee relief, corporate tax, cross-border cash accounts and cross-border data lines — compared across Haikou districts, closing with a staged “land first, fill the gaps later” plan.</p>
+<div class="wmeta"><span><b>7</b> incentives</span><span>district comparison</span><span>staged landing plan</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Report · Thematic</span>
+<h3 class="wtitle">Hengqin individual income tax &amp; Guangzhou 2025 entity policy reviews</h3>
+<p class="wdesc">Regional tax and entity policies broken into decidable items: who qualifies, where the threshold sits, and what it means for registration and staffing decisions.</p>
+<div class="wmeta"><span><b>2</b> reports</span><span>linked to the ledger</span></div>
+</div>
+</article>
+</div>
+</div>
+
+<!-- Applications -->
+<div class="work-panel" data-panel="apply">
+<div class="work-grid">
+<article class="wcard">
+<button aria-label="Enlarge: Youdao Ads application cover" class="wcover media" type="button"><img alt="Cover of the 2026 AI+ application case book: Youdao Ads — an AI-enabled full-chain intelligent agent platform for overseas marketing" loading="lazy" src="assets/project-photos/youdao-cover-ads.jpg"/></button>
+<div class="wbody">
+<span class="wtag">Application · Internet Society of China</span>
+<h3 class="wtitle">Youdao Ads — AI-enabled full-chain agent platform for overseas marketing</h3>
+<p class="wdesc">2026 “AI+” application case book; the same case was submitted for Guangzhou’s AI application service provider track. I handled eligibility mapping, drafting and the evidence pack.</p>
+<div class="wmeta"><span>case book</span><span>submitted</span></div>
+</div>
+</article>
+<article class="wcard">
+<button aria-label="Enlarge: Youdao AI earbuds application cover" class="wcover media" type="button"><img alt="Cover of the 2026 AI+ application case book: Youdao AI simultaneous interpretation earbuds OpenPods" loading="lazy" src="assets/project-photos/youdao-cover-pod.jpg"/></button>
+<div class="wbody">
+<span class="wtag">Application · Internet Society of China</span>
+<h3 class="wtitle">Youdao AI simultaneous interpretation earbuds OpenPods</h3>
+<p class="wdesc">“AI+” application case book; evidence covers translation technology, a Beijing key laboratory, trusted-AI assessment grades and market data.</p>
+<div class="wmeta"><span>case book</span><span>submitted</span></div>
+</div>
+</article>
+<article class="wcard">
+<button aria-label="Enlarge: industry-education application cover" class="wcover media" type="button"><img alt="Cover of the 2026 AI+ application case book: NetEase Youdao AI-empowered digital content industry-education integration" loading="lazy" src="assets/project-photos/youdao-cover-edu.jpg"/></button>
+<div class="wbody">
+<span class="wtag">Application · Internet Society of China</span>
+<h3 class="wtitle">NetEase Youdao AI-empowered digital content, industry-education integration</h3>
+<p class="wdesc">“AI+” application case book focused on where AI lands in content production and talent training.</p>
+<div class="wmeta"><span>case book</span><span>submitted</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Province · Service provider grading</span>
+<h3 class="wtitle">AI service provider applications across Guangdong and Zhejiang</h3>
+<p class="wdesc">Zhejiang AI application service provider (smart education / Ziyue LLM), Guangzhou AI application service provider (Youdao Ads), Hangzhou manufacturing digital engineering provider — shared qualifications and awards, with case-specific evidence swapped in.</p>
+<div class="wmeta"><span><b>6</b> applications</span><span><b>3</b> jurisdictions in parallel</span><span>Zhejiang entered the <b>“Professional”</b> shortlist</span></div>
+</div>
+</article>
+</div>
+</div>
+
+<!-- Convenings -->
+<div class="work-panel" data-panel="event">
+<div class="work-grid">
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Event · Plan</span>
+<h3 class="wtitle">YouTube creator marketing closed-door session &amp; Yoda launch — event plan</h3>
+<p class="wdesc">Six parts: background, overview, highlights, agenda, association support and division of labour. Run with Google, YouTube’s official team and the Guangdong E-commerce Association for small and mid-sized brands going overseas; 50 seats.</p>
+<div class="wmeta"><span><b>4 Nov 2026</b></span><span>IFC Guangzhou, 34F</span><span><b>50</b> guests</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Event · Summit</span>
+<h3 class="wtitle">NetEase Ecosystem Partner Summit · Youdao Ads global creator marketing session</h3>
+<p class="wdesc">Liaised with the Tianhe Park management committee and district industry bureau; owned the government-side communication, targeted company invitations, on-site reception and post-event communications. It was the first session under Tianhe’s standing partner-summit plan.</p>
+<div class="wmeta"><span><b>3</b> guiding organisations</span><span><b>21</b> companies · <b>54</b> leads</span><span><b>7</b> on-site trials · <b>3</b> account intents</span></div>
+</div>
+</article>
+<article class="wcard wspan">
+<div class="wbody">
+<span class="wtag">Agenda · Run of show</span>
+<h3 class="wtitle">Yoda launch agenda (14:30—17:30)</h3>
+<table class="wtable">
+<thead><tr><th>Time</th><th>Module</th><th>Speaker</th></tr></thead>
+<tbody>
+<tr><td>14:40–15:00</td><td>YouTube session</td><td>YouTube, Greater China strategic partnerships director</td></tr>
+<tr><td>15:00–15:20</td><td>Yoda product launch</td><td>Youdao Ads product team</td></tr>
+<tr><td>15:20–15:40</td><td>Cross-border e-commerce playbook</td><td>Youdao Ads overseas KOL business</td></tr>
+<tr><td>15:40–16:00</td><td>Google session</td><td>Google NBS</td></tr>
+<tr><td>16:00–17:30</td><td>Live demo, trial Q&amp;A, coffee</td><td>All</td></tr>
+</tbody>
+</table>
+</div>
+</article>
+<article class="wcard wspan">
+<div class="wbody">
+<span class="wtag">Academic · Conference communications</span>
+<h3 class="wtitle">CNCC 2026 forum — “From Token to Value: building sustainable AI systems and products”</h3>
+<p class="wdesc">Wrote the promotional post and external abstract for the forum, mapping four threads: token cost and efficiency, foundation-model evolution, agent system design, and product and business models. Forum chair: Duan Yitao, chief scientist at NetEase Youdao.</p>
+<div class="wmeta"><span><b>1</b> forum post</span><span>opinion pieces carried by <b>7</b> national and tech media</span></div>
+</div>
+</article>
+</div>
+</div>
+
+<!-- Compliance -->
+<div class="work-panel" data-panel="compliance">
+<div class="work-grid">
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Compliance · External statements</span>
+<h3 class="wtitle">External statements: a four-part structure and one vocabulary</h3>
+<p class="wdesc">Written as fact — service delivered — refund composition — resolution, with one set of product and service terms throughout; reviewed by supervisor and legal before submission to market and education regulators. Five case replies in a single week.</p>
+<div class="wmeta"><span><b>20</b> statements</span><span><b>5</b> replies in one week</span><span>reused as a template</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Analysis · Data</span>
+<h3 class="wtitle">National complaint analysis, January–November 2026</h3>
+<p class="wdesc">Case counts, refunds, repeat complaints and cause categories brought onto one definition, then pivoted and compared month on month to turn one-by-one handling into a reportable risk map.</p>
+<div class="wmeta"><span><b>1,643</b> cases</span><span><b>45.3%</b> settled</span><span><b>24.9%</b> repeat filers</span><span>July peak <b>256</b></span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Audit · Compliance</span>
+<h3 class="wtitle">Provincial education department special audit ledger</h3>
+<p class="wdesc">The audit checklist split into 24 categories and ticked item by item, with statements, ledgers, tax, bank flows and teacher payroll collected by year; teacher lists cross-checked against the regulator’s platform into a provided / gap ledger.</p>
+<div class="wmeta"><span><b>24</b> categories</span><span><b>4</b> payment channels</span><span><b>208</b> course periods</span><span><b>8</b> evidence items</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Tool · Build</span>
+<h3 class="wtitle">GR Workbench: a nine-module, searchable desk</h3>
+<p class="wdesc">Policy radar, application tracker, complaint log and material library turn scattered policies, filings and cases into one searchable index, with a 17:00 automated monitoring job behind it.</p>
+<div class="wmeta"><span><b>9</b> modules</span><span><b>26</b> material types</span><span><b>20</b> official sources</span><span><b>10</b> prompt sets</span></div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<script>
+(function () {
+    var tabs = document.querySelectorAll('.work-tabs button');
+    tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            tabs.forEach(function (t) { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+            btn.classList.add('active'); btn.setAttribute('aria-selected', 'true');
+            document.querySelectorAll('.work-panel').forEach(function (panel) {
+                panel.classList.toggle('active', panel.getAttribute('data-panel') === btn.getAttribute('data-tab'));
+            });
+        });
+    });
+})();
+</script>
 <section class="section-padding fade-in">
 <div class="container-custom">
-<h2 class="font-serif text-2xl font-bold text-primary mb-4">05 · Reflections</h2>
+<h2 class="font-serif text-2xl font-bold text-primary mb-4">06 · Reflections</h2>
 <div class="space-y-4 text-lg text-secondary/80 leading-relaxed">
 <p>This experience challenged my earlier perception that government affairs was simply about relationships. I came to understand its value in technology companies: neither mechanically imposing policies at the expense of business nor pursuing growth without regard for rules, but translating between regulators and business teams. This means turning policy language into actionable requirements and presenting corporate innovation in ways aligned with policy priorities.</p>
 <p>My greatest growth was learning to solve problems under multiple constraints. Regulatory boundaries, business needs and limited time require a careful balance—protecting compliance without unnecessarily restricting innovation.</p>

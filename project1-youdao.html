@@ -49,7 +49,35 @@
 <style>
         html { scroll-behavior: smooth; }
     </style>
-<link href="assets/covers.css" rel="stylesheet"/><link href="assets/final-polish.css" rel="stylesheet"/></head>
+<link href="assets/covers.css" rel="stylesheet"/><link href="assets/final-polish.css" rel="stylesheet"/><style>
+/* ===== Project 01 · 作品选辑 ===== */
+.work-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.work-tabs button{font-size:12.5px;letter-spacing:.02em;padding:9px 16px;border:1px solid #dbe4ec;color:#3c4b5c;background:#fff;border-radius:999px;cursor:pointer;transition:all .2s}
+.work-tabs button:hover{border-color:#3e92cc;color:#0a2463}
+.work-tabs button.active{background:#0a2463;border-color:#0a2463;color:#fff}
+.work-panel{display:none}
+.work-panel.active{display:block}
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.wcard{border:1px solid #e2e8f0;background:#fff;display:flex;flex-direction:column;min-width:0}
+.wcard.wspan{grid-column:1/-1}
+.wcard .wcover{display:block;width:100%;height:auto;aspect-ratio:1242/913;padding:0;border:0;border-bottom:1px solid #eef2f6;background:#fff;cursor:zoom-in;overflow:hidden}
+.wcard .wcover img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .4s}
+.wcard .wcover:hover img{transform:scale(1.02)}
+.wcard .wbody{padding:18px 20px 20px}
+.wtag{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#3e92cc;font-weight:600}
+.wtitle{font-size:15px;font-weight:600;color:#0a2463;line-height:1.6;margin:8px 0 8px}
+.wdesc{font-size:13.5px;line-height:1.8;color:#5a6b7c}
+.wmeta{margin-top:14px;padding-top:12px;border-top:1px dashed #e2e8f0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#7b8a97}
+.wmeta b{color:#0a2463;font-weight:600}
+.wtable{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}
+.wtable th{text-align:left;font-weight:600;color:#0a2463;font-size:11.5px;letter-spacing:.06em;border-bottom:1px solid #dbe4ec;padding:8px 10px 8px 0}
+.wtable td{padding:9px 10px 9px 0;border-bottom:1px solid #f1f5f9;color:#4a5b6c;line-height:1.6;vertical-align:top}
+.wtable td:first-child{white-space:nowrap;color:#0a2463;font-variant-numeric:tabular-nums}
+.work-note{font-size:12px;color:#8a97a5;margin:0 0 22px}
+@media(max-width:640px){.work-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
 <body class="font-sans antialiased bg-white text-gray-900">
 <!-- 图片灯箱 -->
 <div class="lightbox" id="lightbox">
@@ -129,9 +157,200 @@
 </div>
 </div>
 </section>
+<!-- 作品选辑 -->
+<section class="section-padding border-b border-border fade-in" id="works">
+<div class="container-custom">
+<h2 class="font-serif text-2xl font-bold text-primary mb-3">05 · 作品选辑</h2>
+<p class="text-secondary/80 leading-relaxed mb-2">四类产出，每一件都能回溯到具体文件：政策监测与专题研究、项目申报、会议与活动、合规与知识沉淀。</p>
+<p class="work-note">共 16 件 · 点击封面可放大查看</p>
+<div class="work-tabs" role="tablist" aria-label="作品分类">
+<button aria-selected="true" class="active" data-tab="policy" role="tab" type="button">政策监测 · 4</button>
+<button aria-selected="false" data-tab="apply" role="tab" type="button">项目申报 · 4</button>
+<button aria-selected="false" data-tab="event" role="tab" type="button">会议与活动 · 4</button>
+<button aria-selected="false" data-tab="compliance" role="tab" type="button">合规与方法 · 4</button>
+</div>
+
+<!-- 政策监测 -->
+<div class="work-panel active" data-panel="policy">
+<div class="work-grid">
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Monitoring · 每日机制</span>
+<h3 class="wtitle">五板块 AI 政策每日简报</h3>
+<p class="wdesc">固定教育部、网信办、国补、促经济、广东广告五个板块，每日 17:00 定时输出。重复检索交给定时任务，人只留来源核验与业务适配判断；条目按“新增 / 已收录 / 今日无新增”逐日比对。</p>
+<div class="wmeta"><span><b>21</b> 期</span><span><b>300+</b> 条动态</span><span><b>约 12.6 万字</b></span><span><b>20</b> 个官方信息源</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Ledger · 政策台账</span>
+<h3 class="wtitle">广东广告政策台账（工信 / 商务 / 发改）</h3>
+<p class="wdesc">三张台账逐条比对，识别新增及关联政策；把广州市服务业促进方案中的“广告”条款纳入市级跟踪，并定下“当日识别—次日回写”的更新规则。</p>
+<div class="wmeta"><span>在库 <b>23</b> 条</span><span>识别新增 <b>8</b> 条（省级 7 · 市级 1）</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Report · 专题报告</span>
+<h3 class="wtitle">《海南自贸港广告政策分析报告》</h3>
+<p class="wdesc">从个税优惠、人才保障、59 国免签、文化建设费减免、企业减税、跨境资金账户到跨境数据专线七项普惠政策切入，比较海口各区产业环境，最后落到“先落地、再补位”的分步路径。</p>
+<div class="wmeta"><span><b>7</b> 项普惠政策</span><span>区域产业环境对比</span><span>分步落地规划</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Report · 专题</span>
+<h3 class="wtitle">《横琴个人所得税政策》《2025 广州主体政策梳理》</h3>
+<p class="wdesc">把区域税制与主体政策拆成可判断的条目：谁适用、门槛在哪、对业务落地意味着什么，直接对应区域的注册与用工选择。</p>
+<div class="wmeta"><span><b>2</b> 份专题</span><span>与政策台账联动</span></div>
+</div>
+</article>
+</div>
+</div>
+
+<!-- 项目申报 -->
+<div class="work-panel" data-panel="apply">
+<div class="work-grid">
+<article class="wcard">
+<button aria-label="放大查看：Youdao Ads 申报书封面" class="wcover media" type="button"><img alt="2026 年“人工智能+”应用案例申报书封面：Youdao Ads——AI 赋能出海营销全链路智能体创新应用平台" loading="lazy" src="assets/project-photos/youdao-cover-ads.jpg"/></button>
+<div class="wbody">
+<span class="wtag">Application · 中国互联网协会</span>
+<h3 class="wtitle">Youdao Ads——AI 赋能出海营销全链路智能体创新应用平台</h3>
+<p class="wdesc">2026 年“人工智能+”应用案例申报书；同一案例同步用于广州市人工智能应用服务商（数字营销出海）报送，承担条件对照、正文撰写与佐证材料整合。</p>
+<div class="wmeta"><span>案例申报书</span><span>已提交</span></div>
+</div>
+</article>
+<article class="wcard">
+<button aria-label="放大查看：有道 AI 同传耳机申报书封面" class="wcover media" type="button"><img alt="2026 年“人工智能+”应用案例申报书封面：有道 AI 同传耳机 OpenPods——随身语言智能终端创新应用" loading="lazy" src="assets/project-photos/youdao-cover-pod.jpg"/></button>
+<div class="wbody">
+<span class="wtag">Application · 中国互联网协会</span>
+<h3 class="wtitle">有道 AI 同传耳机 OpenPods——随身语言智能终端创新应用</h3>
+<p class="wdesc">“人工智能+”应用案例申报书；佐证材料覆盖翻译技术积累、北京市重点实验室、可信 AI 评估等级与市场数据。</p>
+<div class="wmeta"><span>案例申报书</span><span>已提交</span></div>
+</div>
+</article>
+<article class="wcard">
+<button aria-label="放大查看：AI 赋能数字内容产教融合申报书封面" class="wcover media" type="button"><img alt="2026 年“人工智能+”应用案例申报书封面：网易有道 AI 赋能数字内容产教融合应用案例" loading="lazy" src="assets/project-photos/youdao-cover-edu.jpg"/></button>
+<div class="wbody">
+<span class="wtag">Application · 中国互联网协会</span>
+<h3 class="wtitle">网易有道 AI 赋能数字内容产教融合应用案例</h3>
+<p class="wdesc">“人工智能+”应用案例申报书，聚焦 AI 在数字内容生产与人才培养环节的落地成效。</p>
+<div class="wmeta"><span>案例申报书</span><span>已提交</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Province · 服务商分级</span>
+<h3 class="wtitle">粤浙三地人工智能服务商申报</h3>
+<p class="wdesc">浙江省人工智能应用服务商（智慧教育 / 子曰大模型）、广州市人工智能应用服务商（Youdao Ads）、杭州市优质制造业数字工程服务商；三地材料互校口径，共用通用资质与奖项，只替换个案佐证。</p>
+<div class="wmeta"><span><b>6</b> 份申报</span><span><b>3</b> 地并行</span><span>浙江进入<b>“专业级”</b>公示名单</span></div>
+</div>
+</article>
+</div>
+</div>
+
+<!-- 会议与活动 -->
+<div class="work-panel" data-panel="event">
+<div class="work-grid">
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Event · 活动方案</span>
+<h3 class="wtitle">《YouTube 创作者营销闭门会暨 Yoda 新品发布活动方案》</h3>
+<p class="wdesc">背景—概况—亮点—议程—协会支持事项—分工与保障六段式；联合 Google、YouTube 官方团队与广东省网商协会，面向大湾区中小出海品牌，规模 50 人。</p>
+<div class="wmeta"><span><b>2026.11.04</b></span><span>广州 IFC 34F</span><span><b>50</b> 人规模</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Event · 生态大会</span>
+<h3 class="wtitle">网易生态伙伴大会 · Youdao Ads 全球创作者营销生态专场</h3>
+<p class="wdesc">对接天河科技园管委会与区科工信局，负责政府侧沟通、企业定向邀约、现场接待与会后传播；活动是《天河区常态化举办生态伙伴大会工作方案》印发后的首场。</p>
+<div class="wmeta"><span><b>3</b> 家指导单位</span><span><b>21</b> 家企业 · <b>54</b> 位负责人</span><span>现场 <b>7</b> 家试用 · <b>3</b> 家开户意向</span></div>
+</div>
+</article>
+<article class="wcard wspan">
+<div class="wbody">
+<span class="wtag">Agenda · 议程</span>
+<h3 class="wtitle">Yoda 新品发布会议程（14:30—17:30）</h3>
+<table class="wtable">
+<thead><tr><th>时间</th><th>模块</th><th>主讲</th></tr></thead>
+<tbody>
+<tr><td>14:40–15:00</td><td>YouTube 分享</td><td>YouTube 大中华区策略合作伙伴总监</td></tr>
+<tr><td>15:00–15:20</td><td>Yoda 产品发布</td><td>Youdao Ads 产品团队</td></tr>
+<tr><td>15:20–15:40</td><td>电商出海营销方案</td><td>Youdao Ads 海外 KOL 商务</td></tr>
+<tr><td>15:40–16:00</td><td>Google 分享</td><td>Google NBS</td></tr>
+<tr><td>16:00–17:30</td><td>现场 Demo 路演 + 试用答疑 + 茶歇</td><td>全体</td></tr>
+</tbody>
+</table>
+</div>
+</article>
+<article class="wcard wspan">
+<div class="wbody">
+<span class="wtag">Academic · 学术会议传播</span>
+<h3 class="wtitle">CNCC 2026 专题论坛「从 Token 到价值：可持续人工智能系统和产品的构建与实践」</h3>
+<p class="wdesc">为专题论坛撰写宣传推文与外部摘要，梳理 Token 成本与效率、基座大模型演进、智能体系统设计、产品落地与商业模式四条议题线；论坛主席为网易有道首席科学家段亦涛。</p>
+<div class="wmeta"><span>论坛推文 <b>1</b> 篇</span><span><b>7</b> 家央媒与科技媒体发布观点稿</span></div>
+</div>
+</article>
+</div>
+</div>
+
+<!-- 合规与方法 -->
+<div class="work-panel" data-panel="compliance">
+<div class="work-grid">
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Compliance · 对外说明</span>
+<h3 class="wtitle">对外情况说明：四段式与统一口径</h3>
+<p class="wdesc">按“事实—履约—退费构成—处理方案”四段撰写，统一产品与服务口径（电子出版物产品、按使用进度核算），经带教与法务复核后报送市监、教育部门；单周完成 5 起核查答复。</p>
+<div class="wmeta"><span><b>20</b> 份情况说明</span><span>单周 <b>5</b> 起核查答复</span><span>模板化复用</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Analysis · 数据分析</span>
+<h3 class="wtitle">《2026 年 1—11 月全国外诉分析》</h3>
+<p class="wdesc">先统一案件数、退费、重复投诉与原因分类的统计口径，再用数据透视与环比看趋势，把逐单处理变成能汇报的风险地图。</p>
+<div class="wmeta"><span><b>1643</b> 单</span><span>和解率 <b>45.3%</b></span><span>重复投诉 <b>24.9%</b></span><span>7 月峰值 <b>256</b> 单</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Audit · 合规审计</span>
+<h3 class="wtitle">省教育厅专项审计材料台账</h3>
+<p class="wdesc">把审计清单拆成 24 类逐项打勾，按年归集报表、总账、纳税、银行流水与师资薪酬；比对官网与监管平台教师名单，输出“已提供 / 缺口”台账。</p>
+<div class="wmeta"><span><b>24</b> 类材料</span><span><b>4</b> 个支付渠道</span><span><b>208</b> 个商品周期</span><span><b>8</b> 项取证</span></div>
+</div>
+</article>
+<article class="wcard">
+<div class="wbody">
+<span class="wtag">Tool · 工具</span>
+<h3 class="wtitle">GR 工作台：9 个模块的可检索工作台</h3>
+<p class="wdesc">政策雷达、申报台账、监管客诉、材料库等模块，把散落的政策、申报、客诉与材料变成可检索的索引，并配置每日 17:00 的自动监测任务。</p>
+<div class="wmeta"><span><b>9</b> 个模块</span><span><b>26</b> 类材料</span><span><b>20</b> 个官方信息源</span><span><b>10</b> 套提示词</span></div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<script>
+(function () {
+    var tabs = document.querySelectorAll('.work-tabs button');
+    tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            tabs.forEach(function (t) { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+            btn.classList.add('active'); btn.setAttribute('aria-selected', 'true');
+            document.querySelectorAll('.work-panel').forEach(function (panel) {
+                panel.classList.toggle('active', panel.getAttribute('data-panel') === btn.getAttribute('data-tab'));
+            });
+        });
+    });
+})();
+</script>
 <section class="section-padding fade-in">
 <div class="container-custom">
-<h2 class="font-serif text-2xl font-bold text-primary mb-4">05 · 收获与反思</h2>
+<h2 class="font-serif text-2xl font-bold text-primary mb-4">06 · 收获与反思</h2>
 <div class="space-y-4 text-lg text-secondary/80 leading-relaxed">
 <p>这段经历打破了我之前对政府事务"就是搞关系"的刻板印象，真正理解了科技企业GR的核心价值：既不是生硬地照搬政策要求限制业务发展，也不是不顾规则野蛮生长，而是要成为监管和业务之间的翻译官——把政策语言转化为业务能懂、能执行的具体要求，同时把企业的创新实践包装成政策鼓励的方向，实现双向对齐。</p>
 <p>最大的成长是学会了在多重约束下解决问题：政策有红线、业务有发展需求、时间有限，需要在三者之间找到平衡点，既不能触碰合规底线，也不能过度限制业务创新。</p>
